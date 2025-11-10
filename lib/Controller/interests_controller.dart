@@ -53,6 +53,7 @@
 //           'Failed to load categories: ${categoriesResponse.message}',
 //         );
 //       }
+//
 //     } catch (e) {
 //       errorMessage.value = 'Failed to load interests: $e';
 //       print('❌ Error loading interest data: $e');
