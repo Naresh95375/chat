@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Alice",
+    "age": 24,
+    "images": [
+      "https://cutedp.org/wp-content/uploads/2024/07/cute-girl-pic-44.jpg",
+      "https://i.pinimg.com/736x/fb/2d/ee/fb2deec41337295293075ff7ee649b0c.jpg",
+      "https://i.pinimg.com/1200x/d4/e1/fb/d4e1fb5179f39df14bf780d65ac75fd2.jpg"
+    ],
+    "bio": "Looking for meaningful connections",
+    "privatePicsCount": 3,
+    "gender": "Woman",
+    "orientation": "Bisexual",
+    "relationship": "Monogamy",
+    "location": "India, Mándvi"
+  },
+  {
+    "name": "Emma",
+    "age": 26,
+    "images": [
+      "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=60",
+      "https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=500&q=60",
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=500&q=60"
+    ],
+    "bio": "Adventure seeker and coffee lover",
+    "privatePicsCount": 3,
+    "gender": "Woman",
+    "orientation": "Straight",
+    "relationship": "Open to dating",
+    "location": "New York, USA"
+  },
+  {
+    "name": "Sophia",
+    "age": 23,
+    "images": [
+      "https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=500&q=60",
+      "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=500&q=60",
+      "https://images.unsplash.com/photo-1506765515384-028b60a970df?auto=format&fit=crop&w=500&q=60"
+    ],
+    "bio": "Art enthusiast and traveler",
+    "privatePicsCount": 3,
+    "gender": "Woman",
+    "orientation": "Bisexual",
+    "relationship": "Monogamy",
+    "location": "London, UK"
+  },
+  {
+    "name": "Mia",
+    "age": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1520813792240-56fc4a3765a7?auto=format&fit=crop&w=500&q=60",
+      "https://i.pinimg.com/736x/3f/2c/13/3f2c1327e2c1c67238caef88345d14b5.jpg",
+      "https://images.unsplash.com/photo-1504595403659-9088ce801e29?auto=format&fit=crop&w=500&q=60"
+    ],
+    "bio": "Foodie and yoga practitioner",
+    "privatePicsCount": 3,
+    "gender": "Woman",
+    "orientation": "Straight",
+    "relationship": "Serious relationship",
+    "location": "Tokyo, Japan"
+  }
+]
