@@ -61,6 +61,7 @@
 //     }
 //   }
 //
+//
 //   Future<void> _loadAllCategoryInterests() async {
 //     try {
 //       for (final category in interestCategories) {
